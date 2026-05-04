@@ -1,0 +1,12 @@
+# Environment variables
+.env
+*.log
+
+# OpenClaw internal
+openclaw/
+*.sh~
+*.swp
+.DS_Store
+Thumbs.db
+/tmp/
+*.tmp

@@ -1,0 +1,15 @@
+🤖 Daily AI News Digest - {DATE}
+
+1️⃣ **{ARTICLE_1_TITLE}**  
+{ARTICLE_1_SUMMARY}  
+🔗 {ARTICLE_1_LINK}
+
+2️⃣ **{ARTICLE_2_TITLE}**  
+{ARTICLE_2_SUMMARY}  
+🔗 {ARTICLE_2_LINK}
+
+3️⃣ **{ARTICLE_3_TITLE}**  
+{ARTICLE_3_SUMMARY}  
+🔗 {ARTICLE_3_LINK}
+
+#AI #ArtificialIntelligence #MachineLearning #TechNews
